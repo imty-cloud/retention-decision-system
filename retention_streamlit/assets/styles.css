@@ -98,7 +98,7 @@ div[data-testid="stExpander"] details { border-radius: 10px; }
 [data-testid="stSidebarHeader"] { flex-wrap: wrap; height: auto !important; padding-bottom: 0; }
 [data-testid="stSidebarHeader"]::after { content: "Retention Decision System"; flex-basis: 100%; color: #FFFFFF;
   font-weight: 700; font-size: 1.12rem; margin-top: 10px; letter-spacing: -0.01em; }
-[data-testid="stSidebarNav"]::before { content: "CRM Intelligence & Prescriptive Analytics"; display: block; color: #B9C7DB;
+[data-testid="stSidebarNav"]::before { content: ""; display: block; color: #B9C7DB;
   font-size: 0.8rem; padding: 0 1rem 12px 1.5rem; margin-top: -6px; border-bottom: 1px solid rgba(255,255,255,0.12); margin-bottom: 8px; }
 [data-testid="stSidebarNavSeparator"] { display: none; }
 

@@ -26,33 +26,12 @@ configs/       tham số thiết kế và ngưỡng cổng phát hành
 src/           mã nguồn từng giai đoạn (s1 … s8b) và kiểm định ngoài (s9)
 tests/         kiểm thử tự động (pytest)
 tools/         script sinh bảng và hình phụ trợ
-notebooks/     notebook chạy tuần tự các giai đoạn
 models/        mô hình đã huấn luyện
 data/          dữ liệu thô (online_retail_ii.zip) và dữ liệu đã xử lý
 outputs/       bảng, hình, manifest kết quả
 retention_streamlit/   mã nguồn dashboard
 ```
 
-## Chạy thử
 
-Yêu cầu Python 3.11 trở lên.
 
-```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python -m pytest -q
-```
 
-Chạy dashboard trên máy:
-
-```bash
-pip install -r retention_streamlit/requirements.txt
-streamlit run retention_streamlit/streamlit_app.py
-```
-
-Chạy lại toàn bộ pipeline sẽ ghi đè dữ liệu và mô hình đã có, nên chỉ làm trên bản sao của dự án.
-
-## Dữ liệu và giấy phép
-
-- **Online Retail II** – Chen, D. (2012), UCI Machine Learning Repository, CC BY 4.0: <https://doi.org/10.24432/C5CG6D>. Có trong `data/raw/online_retail_ii.zip`.
-- **Hillstrom** – MineThatData E-Mail Analytics And Data Mining Challenge (2008). Không có giấy phép rõ ràng nên không đưa vào kho; script `s9` tự tải khi chạy.
